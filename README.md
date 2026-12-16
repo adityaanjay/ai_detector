@@ -18,6 +18,14 @@ pkg update -y
 bash setup_termux.sh
 ```
 
+Catatan: paket OpenCV (`python-opencv-python`) ada di repo X11 Termux, jadi skrip setup menjalankan `pkg install x11-repo` dulu. Jika dijalankan manual:
+
+```bash
+pkg install -y x11-repo
+pkg update -y
+pkg install -y python python-numpy python-opencv-python python-onnxruntime termux-api
+```
+
 Model (~43 MB) akan diunduh otomatis saat pertama kali dijalankan, atau manual:
 
 ```bash

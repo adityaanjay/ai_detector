@@ -3,7 +3,9 @@ set -e
 echo "=== Setup hand-yo untuk Termux ==="
 
 pkg update -y && pkg upgrade -y
-pkg install -y python python-pip python-numpy opencv-python python-onnxruntime termux-api
+pkg install -y x11-repo
+pkg update -y
+pkg install -y python python-pip python-numpy python-opencv-python python-onnxruntime termux-api
 
 python3 -c "import cv2, numpy, onnxruntime" 2>/dev/null && echo "Semua dependensi OK" || {
   echo "Beberapa paket gagal, mencoba via pip..."
